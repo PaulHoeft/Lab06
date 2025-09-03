@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to my Web Portfolio</title>
+</head>
+<body>
+    <header>
+        <h1>Welcome to my Web Portfolio</h1>
+        <nav class="menu">
+            <ul>
+                <li><a href="#aboutme">About Me</a></li>
+                <li><a href="#webdev">Web Development Basics</a></li>
+                <li><a href="#sampcode">Sample Code</a></li>
+                <li><a href="#weeksch">Weekly Schedule</a></li>
+                <li><a href="#labdet">Lab Details</a></li>
+                <li><a href="#conm">Contact Me</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="aboutme">
+            <h2>About Me</h2>
+            <figure>
+                <img src="https://img.freepik.com/premium-vector/print_1150217-428.jpg" width="300" alt="Portfolio image">
+                <figcaption>This is a figure element with an image and a caption</figcaption>
+            </figure>
+            <p>
+                I love web development!<br>
+                It allows me to build cool things with just code.<br>
+                HTML uses tags like &lt;div&gt; and &lt;section&gt; to organize content.
+            </p>
+        </section>
+
+        <section id="webdev">
+            <h2>Web Development Basics</h2>
+            <p>
+                HTML stands for Hyper Text Markup Language. It structures content using tags like 
+                &lt;h1&gt;, &lt;p&gt;, and &lt;img&gt;.
+            </p>
+        </section>
+
+        <section id="sampcode">
+            <h2>Sample Code</h2>
+            <pre>
+function hello() {
+   console.log("Hello, world!");
+}
+            </pre>
+            <blockquote>"Web development is like magic — except it's real and you can learn it."</blockquote>
+        </section>
+
+        <section id="weeksch">
+            <h2>Weekly Schedule</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Day</th>
+                        <th>Activity</th>
+                        <th>Time</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Monday</td>
+                        <td>Lecture</td>
+                        <td>10:00 AM</td>
+                    </tr>
+                    <tr>
+                        <td>Wednesday</td>
+                        <td>Lab</td>
+                        <td>2:00 PM</td>
+                    </tr>
+                    <tr>
+                        <td>Friday</td>
+                        <td>Project Work</td>
+                        <td>1:00 PM</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="labdet">
+            <h2>Lab Details</h2>
+            <pre>
+Lab sessions take place every Wednesday in EnGeo2203 at 2:00 PM. Attendance is required.
+
+Made with &hearts; and HTML.
+&copy; 2025 Paul Hoeft - All Rights Reserved
+<footer>
+Last updated: August 26, 2025
+</footer>
+            </pre>
+        </section>
+    </main>
+
+    <section id="conm">
+        <form action="#">
+            <label for="name">Name:</label>
+            <br><input type="text" id="name" name="name">
+            <br><br>
+            <label for="email">Email:</label>
+            <br><input type="email" id="email">
+            <br><br>
+            <label for="color">Favorite Color:</label>
+            <br><input type="color" id="color">
+            <br><br>
+            <label for="birthday">Birthday:</label>
+            <br><input type="date" id="birthday" name="birthday">
+            <br><br>
+            <label for="radio">Are you enjoying this lab:</label>
+            <br><input type="radio" id="option1" name="group1" value="value1">
+            <label for="value1">Yes</label>
+            <br>
+            <input type="radio" id="option2" name="group1" value="value2">
+            <label for="value2">No</label>
+            <br><br>
+            <label for="zip">Course</label>
+            <select name="zip" id="zip">
+                <option value="">Select</option>
+                <option value="22801">IT301</option>
+            </select>
+            <br>
+            <br>
+            <label for="textarea">Feedback:</label>
+            <br><textarea type="textarea" id="textarea" placeholder="Type here!"></textarea>
+            <br><br>
+            <button type="submit">Submit</button>
+        </form>
+
+    </section>
+
+</body>
+</html>
